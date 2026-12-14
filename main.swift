@@ -110,6 +110,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         toggleItem.target = self
         hoursField.target = self
         hoursField.action = #selector(lockInForHours) // Return in the field.
+        hoursField.cell?.sendsActionOnEndEditing = false // Not when the menu just closes.
         hoursField.controlSize = .small
         hoursField.font = .systemFont(ofSize: NSFont.smallSystemFontSize)
         hoursField.widthAnchor.constraint(equalToConstant: 40).isActive = true
